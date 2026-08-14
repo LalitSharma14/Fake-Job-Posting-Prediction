@@ -158,7 +158,7 @@ This project demonstrates an effective approach to detect fraudulent job posting
 ---
 
 ## Contributor
-**Abutalha Shaikh** - [GitHub](https://github.com/38832)
+**LALIT SHARMA** - [GitHub](https://github.com/LalitSharma14)
 
 ---
 
